@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Monitor, Smartphone, Radio, Zap } from 'lucide-react';
 import { AppMode } from './types';
-import SenderView from './components/SenderView';
-import ReceiverView from './components/ReceiverView';
+import SenderDevice from './components/SenderDevice';
+import ReceiverDevice from './components/ReceiverDevice';
 
 const App = () => {
   const [mode, setMode] = useState<AppMode>(AppMode.HOME);
@@ -86,8 +86,8 @@ const App = () => {
           </div>
         )}
 
-        {mode === AppMode.SENDER && <SenderView onBack={() => setMode(AppMode.HOME)} />}
-        {mode === AppMode.RECEIVER && <ReceiverView onBack={() => setMode(AppMode.HOME)} />}
+        {mode === AppMode.SENDER && <SenderDevice onBack={() => setMode(AppMode.HOME)} />}
+        {mode === AppMode.RECEIVER && <ReceiverDevice onBack={() => setMode(AppMode.HOME)} />}
 
       </main>
 
