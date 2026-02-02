@@ -1,0 +1,16 @@
+{
+  "short_name": "SonicLink",
+  "name": "SonicLink Audio & Files",
+  "icons": [
+    {
+      "src": "https://esm.sh/lucide-static@0.378.0/icons/radio.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#09090b",
+  "background_color": "#09090b",
+  "orientation": "portrait"
+}

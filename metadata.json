@@ -1,0 +1,8 @@
+{
+  "name": "SonicLink Audio & Files",
+  "description": "Streaming de áudio de baixa latência e transferência de arquivos via Wi-Fi local.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
